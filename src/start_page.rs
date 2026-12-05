@@ -17,6 +17,8 @@ use std::path::PathBuf;
 
 #[cfg(target_os = "ios")]
 use rustudio_core::ios_dialog as rfd;
+#[cfg(target_os = "android")]
+use rustudio_core::android_dialog as rfd;
 use std::sync::mpsc::{channel, Receiver, Sender};
 
 use egui::{Color32, CornerRadius, Pos2, Rect, RichText, Sense, Stroke, Vec2};

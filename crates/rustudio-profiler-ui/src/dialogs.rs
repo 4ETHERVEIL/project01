@@ -6,6 +6,8 @@ use std::sync::mpsc::{channel, Receiver, TryRecvError};
 
 #[cfg(target_os = "ios")]
 use rustudio_core::ios_dialog as rfd;
+#[cfg(target_os = "android")]
+use rustudio_core::android_dialog as rfd;
 
 pub enum Done {
     Open(PathBuf),

@@ -15,6 +15,8 @@ use std::sync::mpsc::{self, Receiver};
 
 #[cfg(target_os = "ios")]
 use rustudio_core::ios_dialog as rfd;
+#[cfg(target_os = "android")]
+use rustudio_core::android_dialog as rfd;
 
 use egui::{
     Align, Align2, Color32, CornerRadius, FontFamily, FontId, Layout, Margin, Pos2, Rect,

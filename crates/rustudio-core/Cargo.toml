@@ -61,3 +61,6 @@ flate2 = "1"
 [dev-dependencies]
 # mesh.rs's tests encode a mesh (the root crate's dev-dependency).
 draco-core = { version = "2.3", default-features = false, features = ["decoder", "encoder"] }
+
+[target.'cfg(target_os = "android")'.dependencies]
+robius-file-picker = "0.3.1"

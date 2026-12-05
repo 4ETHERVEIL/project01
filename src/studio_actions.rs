@@ -8,6 +8,8 @@ use rbx_dom_weak::types::{Ref, Variant};
 
 #[cfg(target_os = "ios")]
 use rustudio_core::ios_dialog as rfd;
+#[cfg(target_os = "android")]
+use rustudio_core::android_dialog as rfd;
 
 use crate::app::{Editor, PendingAction, Tab, Tool};
 use rustudio_render::render::MeshKind;

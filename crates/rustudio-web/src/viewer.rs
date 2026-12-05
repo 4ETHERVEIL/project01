@@ -8,6 +8,8 @@ use rbx_dom_weak::types::{CFrame, Color3, Color3uint8, Matrix3, Ref, Variant, Ve
 use rbx_dom_weak::InstanceBuilder;
 
 use rustudio_core::doc::{self, Document};
+#[cfg(target_os = "android")]
+use rustudio_core::android_dialog as rfd;
 use rustudio_core::mech;
 use rustudio_core::time::Instant;
 use rustudio_render::camera::{Camera, CameraPrefs};

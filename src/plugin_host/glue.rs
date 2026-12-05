@@ -6,6 +6,8 @@ use std::path::PathBuf;
 
 #[cfg(target_os = "ios")]
 use rustudio_core::ios_dialog as rfd;
+#[cfg(target_os = "android")]
+use rustudio_core::android_dialog as rfd;
 
 use crate::app::{Editor, Level};
 use crate::file_dialog::{Kind, Purpose};
