@@ -1,0 +1,48 @@
+plugins {
+    id "com.android.application"
+}
+
+def workspaceRoot = rootProject.projectDir.toPath().resolve("../..").normalize().toFile()
+def generatedRustudioAssets = layout.buildDirectory.dir("generated/rustudioAssets")
+def packagedNativeLibs = layout.projectDirectory.dir("src/main/jniLibs")
+
+android {
+    namespace "id.xenorastudio"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "id.xenorastudio"
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName "1.0.0"
+        ndk { abiFilters "arm64-v8a" }
+    }
+
+    sourceSets {
+        main {
+            jniLibs.srcDir packagedNativeLibs
+            assets.srcDir generatedRustudioAssets
+        }
+    }
+
+    packaging {
+        jniLibs { useLegacyPackaging = true }
+        resources { excludes += ["META-INF/**"] }
+    }
+}
+
+tasks.register("buildRustudioAndroid", Exec) {
+    workingDir workspaceRoot
+    commandLine "cargo", "ndk", "-t", "arm64-v8a", "-P", "26", "-o",
+        packagedNativeLibs.asFile.absolutePath, "build", "--release", "-p", "rustudio-android"
+}
+
+tasks.register("stageRustudioAndroidAssets", Copy) {
+    from new File(workspaceRoot, "api-dump.json")
+    into new File(generatedRustudioAssets.get().asFile, "resources")
+}
+
+tasks.named("preBuild").configure {
+    dependsOn("buildRustudioAndroid", "stageRustudioAndroidAssets")
+}

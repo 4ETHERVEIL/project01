@@ -1,0 +1,40 @@
+id = "rustudio.graphite"
+name = "Graphite"
+appearance = "dark"
+
+[colors]
+bg = "#17191d"
+panel = "#202329"
+panel_alt = "#2b2e35"
+panel_dark = "#1c1e23"
+menu_bar = "#24272d"
+active_tab = "#363a43"
+divider = "#454a54"
+text = "#e5e7eb"
+text_dim = "#a1a6b0"
+accent = "#8b9bad"
+select = "#a9c7e8"
+select_bg = "#394b61"
+hover_bg = "#343840"
+hover_3d = "#c6d8e8"
+faint_bg = "#1a1c21"
+warn = "#edc56c"
+error = "#ed7777"
+success = "#79c99b"
+selection_text = "#ffffff"
+device_bar_bg = "#15171a"
+device_pill_bg = "#292c32"
+device_pill_open_bg = "#e5e7eb"
+device_frame_body = "#090a0b"
+device_frame_body_grey = "#202124"
+device_side_button = "#3d3f43"
+device_bezel_feature = "#222428"
+device_chip_bg = "#30333a"
+
+[metrics]
+corner_radius_window = 10
+corner_radius_widget = 8
+item_spacing = [7.0, 5.0]
+button_padding = [8.0, 4.0]
+tab_bar_height = 30.0
+dock_separator_width = 2.0

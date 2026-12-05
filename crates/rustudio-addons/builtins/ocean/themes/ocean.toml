@@ -1,0 +1,40 @@
+id = "rustudio.ocean"
+name = "Ocean"
+appearance = "dark"
+
+[colors]
+bg = "#0d1823"
+panel = "#112231"
+panel_alt = "#193348"
+panel_dark = "#10202d"
+menu_bar = "#142838"
+active_tab = "#21445c"
+divider = "#31556d"
+text = "#e1f1f8"
+text_dim = "#9bb9ca"
+accent = "#168fca"
+select = "#51c7ed"
+select_bg = "#174867"
+hover_bg = "#1d3d52"
+hover_3d = "#8de8ff"
+faint_bg = "#10202b"
+warn = "#f1c66d"
+error = "#ff7d84"
+success = "#64d6aa"
+selection_text = "#ffffff"
+device_bar_bg = "#0b1720"
+device_pill_bg = "#193247"
+device_pill_open_bg = "#e1f1f8"
+device_frame_body = "#061018"
+device_frame_body_grey = "#13212a"
+device_side_button = "#315065"
+device_bezel_feature = "#183040"
+device_chip_bg = "#1d3b50"
+
+[metrics]
+corner_radius_window = 10
+corner_radius_widget = 8
+item_spacing = [7.0, 5.0]
+button_padding = [8.0, 4.0]
+tab_bar_height = 30.0
+dock_separator_width = 2.0

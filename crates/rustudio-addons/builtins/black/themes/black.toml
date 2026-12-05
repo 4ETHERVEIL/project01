@@ -1,0 +1,40 @@
+id = "rustudio.black"
+name = "Black"
+appearance = "dark"
+
+[colors]
+bg = "#000000"
+panel = "#000000"
+panel_alt = "#111216"
+panel_dark = "#08090b"
+menu_bar = "#050506"
+active_tab = "#17191f"
+divider = "#262832"
+text = "#f2f3f7"
+text_dim = "#9a9dab"
+accent = "#3978ff"
+select = "#29b6f6"
+select_bg = "#16345e"
+hover_bg = "#181a20"
+hover_3d = "#8ad7ff"
+faint_bg = "#090a0d"
+warn = "#ffca55"
+error = "#ff666f"
+success = "#58d68d"
+selection_text = "#ffffff"
+device_bar_bg = "#000000"
+device_pill_bg = "#111216"
+device_pill_open_bg = "#f2f3f7"
+device_frame_body = "#000000"
+device_frame_body_grey = "#09090b"
+device_side_button = "#292a2d"
+device_bezel_feature = "#161719"
+device_chip_bg = "#14151a"
+
+[metrics]
+corner_radius_window = 10
+corner_radius_widget = 8
+item_spacing = [7.0, 5.0]
+button_padding = [8.0, 4.0]
+tab_bar_height = 30.0
+dock_separator_width = 2.0

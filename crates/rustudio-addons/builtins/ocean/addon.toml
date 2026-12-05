@@ -1,0 +1,11 @@
+schema = 1
+id = "rustudio.ocean"
+name = "Ocean"
+version = "1.0.0"
+author = "RusTudio"
+description = "A deep blue interface theme with clear cyan selection accents."
+min_rustudio = "0.9.1"
+platforms = ["desktop", "web"]
+
+[contributes]
+ui_themes = ["themes/ocean.toml"]

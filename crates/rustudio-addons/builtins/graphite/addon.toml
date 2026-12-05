@@ -1,0 +1,11 @@
+schema = 1
+id = "rustudio.graphite"
+name = "Graphite"
+version = "1.0.0"
+author = "RusTudio"
+description = "A neutral graphite theme tuned for mobile editor panels."
+min_rustudio = "0.9.1"
+platforms = ["desktop", "web"]
+
+[contributes]
+ui_themes = ["themes/graphite.toml"]
