@@ -8058,7 +8058,8 @@ impl Editor {
 
                                         ui.add_space(4.0);
                                         let mut autocorrect = rustudio_core::rustudio_settings::mobile_autocorrect();
-                                        if menu_toggle(ui, inner_w, "Keyboard autocorrect", &mut autocorrect, if autocorrect { 1.0 } else { 0.0 }) {
+                                        let autocorrect_value = if autocorrect { 1.0 } else { 0.0 };
+                                        if menu_toggle(ui, inner_w, "Keyboard autocorrect", &mut autocorrect, autocorrect_value) {
                                             rustudio_core::rustudio_settings::set_mobile_autocorrect(autocorrect);
                                             rustudio_core::rustudio_settings::flush();
                                             android_bridge::set_autocorrect(autocorrect);
