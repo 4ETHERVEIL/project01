@@ -31,7 +31,7 @@ fn prepare_app_data(app: &android_activity::AndroidApp) {
     }
     let Ok(asset_name) = CString::new("resources/api-dump.json") else { return };
     let asset_manager = app.asset_manager();
-    let Ok(mut asset) = asset_manager.open(&asset_name) else {
+    let Some(mut asset) = asset_manager.open(&asset_name) else {
         log::error!("Missing APK asset resources/api-dump.json");
         return;
     };
